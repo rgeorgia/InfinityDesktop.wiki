@@ -11,5 +11,11 @@ This is a place were we can gather our thoughts, ideas and set a "north star."
 * Standard packages to include in install
 
 ## Notes and Desires
+* Start with lightweight desktop, i.e. openbox
+  * Settle on standard openbox look and feel
+  * Need to port obmenu graphical editor to NetBSD
+  * slim is not pkgin install available and needs to be compiled.
+* Provide some cool background wallpapers
+* Auto populate rc.conf with proper desktop services.
 
 ## Things to consider
