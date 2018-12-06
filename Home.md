@@ -21,11 +21,6 @@ This is a place were we can gather our thoughts, ideas and set a "north star."
   * Add custom options and/or make some things a little more intuitive. i.e. After network config ask to input hostname and domain, or add to the final configure menu.
 
 ## Notes and Desires
-* Start with lightweight desktop, i.e. openbox
-  * Settle on standard openbox look and feel
-  * Need to port obmenu graphical editor to NetBSD
-  * slim is not pkgin install available and needs to be compiled.
 * Provide some cool background wallpapers
-* Auto populate rc.conf with proper desktop services.
 
 ## Things to consider
