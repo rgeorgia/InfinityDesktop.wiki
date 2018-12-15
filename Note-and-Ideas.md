@@ -3,7 +3,7 @@ This is a place were we can gather our thoughts, ideas and things to do.
 
 ***
 
-## Road Map Notes (ya gotta start somewhere):
+## Dynamic Idea List, in no particular order:
 1. Get a list of all applications to be installed by default, i.e. Firefox, Libreoffice, etc
     1. Maybe provide several categories, like developer, home, office, sysadmin
 1. Document what needs to be configured for window manager and applications to run correctly. For example services to be launched in rc.conf and locale and/or changes to login.conf, .xinitrc
