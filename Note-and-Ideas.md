@@ -12,7 +12,8 @@ This is a place were we can gather our thoughts, ideas and things to do.
     1. [Enlightenment](https://www.enlightenment.org/). This looks like a modern desktop
     1. [Openbox](http://openbox.org/wiki/Main_Page) as an option as secondary or backup desktop or default for ARM boards.
 1. Document configuration of desktop, i.e. themes, taskbar, et al.
-    1. Note, if we go with slim, it will have to be compiled. Maybe create an installable and submit for pkgsrc install?
+    1. Note, if we go with slim, it will have to be compiled. Maybe create an _installable_ and submit for pkgsrc install?
+    1. gdm is pkgin ready, but will need to compare any advantages or disadvantages against slim.
 1. Final step before adding stuff to the installer. Create an install script to setup the console.
 
 ## TODO
