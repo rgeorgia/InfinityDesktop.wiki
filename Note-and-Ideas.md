@@ -8,6 +8,7 @@ This is a place were we can gather our thoughts, ideas and things to do.
     1. Maybe provide several categories, like developer, home, office, sysadmin
 1. Document what needs to be configured for window manager and applications to run correctly. For example services to be launched in rc.conf and locale and/or changes to login.conf, .xinitrc
 1. Settle on default desktop.
+    1. [Mate](https://mate-desktop.org/) and [Gnome](https://www.gnome.org/) look like the best options right now. Both are modern and familiar to users.
     1. [Enlightenment](https://www.enlightenment.org/). This looks like a modern desktop
     1. [Openbox](http://openbox.org/wiki/Main_Page) as an option as secondary or backup desktop or default for ARM boards.
 1. Document configuration of desktop, i.e. themes, taskbar, et al.
