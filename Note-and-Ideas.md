@@ -26,3 +26,4 @@ This is a place were we can gather our thoughts, ideas and things to do.
 * Provide some cool background wallpapers
 
 ## Things to consider
+* Add fuse or drivers to allow mounting alter file systems
