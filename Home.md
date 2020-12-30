@@ -22,5 +22,5 @@ Why Infinity? Becuase it will probably take me forever to complete it.
 3. Provide various desktop options
     - Typical or Default
     - Developers
-    - Security Researcher (Just a nice way of saying "Hacker." It would be like [Kali](https://www.kali.org/) but for NetBSD)
+    - Security Researcher (Just a nice way of saying "Hacker." It would be like [Kali](https://www.kali.org/) but for NetBSD or DragonflyBSD)
 4. How to bring lessons learned from an "auto install" package into the NetBSD or DragonflyBSD install script?
