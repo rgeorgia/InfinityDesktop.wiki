@@ -1,6 +1,6 @@
 # Welcome to the **Infinity**  wiki!
 
-(DE for DragonflyBSD and NetBSD)
+(**D**esktop **E**nvironment for NetBSD)
 
 This is a place were we can gather our thoughts, ideas and set a "north star."
 
@@ -22,5 +22,5 @@ Why Infinity? Becuase it will probably take me forever to complete it.
 3. Provide various desktop options
     - Typical or Default
     - Developers
-    - Security Researcher (Just a nice way of saying "Hacker." It would be like [Kali](https://www.kali.org/) but for NetBSD or DragonflyBSD)
-4. How to bring lessons learned from an "auto install" package into the NetBSD or DragonflyBSD install script?
+    - Security Researcher (Just a nice way of saying "Hacker." It would be like [Kali](https://www.kali.org/) but for NetBSD.)
+4. How to bring lessons learned from an "auto install" package into the NetBSD install script?
